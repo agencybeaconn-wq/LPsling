@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bambora Sling Carrier</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<!-- ============ LP_CONFIG — tudo que muda em um só lugar ============ -->
+<script id="lp-config" type="application/json">
+{
+  "title": "Bambora Sling Carrier",
+  "rating": "4.8",
+  "reviewsCount": "3,000+",
+  "purchasedCount": "150,000+",
+  "currency": "€",
+  "checkoutUrl": "https://www.molipy8trk.com/26H4TQR/HK35SJK/?source_id=BAMBORA&sub1=__CLICKID__&sub5=___D98LG9RC77UBS5FS8PS0&adv1=Bambora%20Sling%20Carrier&adv2=https://bamboraco.com/cdn/shop/files/Black_b41f3edc-b053-4e73-bce7-b200631b860c.webp",
+  "bundles": {
+    "b1": { "label": "Buy 1", "qty": 1, "price": 9.99, "compareAt": 34.99, "badge": "71% OFF", "freeShip": false, "popular": false },
+    "b2": { "label": "Buy 2", "qty": 2, "price": 9.99, "compareAt": 69.98, "badge": "2ND FREE", "freeShip": true, "popular": true }
+  },
+  "colors": [
+    { "name": "Black",          "img": "assets/Black_b41f3edc-b053-4e73-bce7--6b58fb09.webp", "sw": "assets/Kaching-Bundles-Black_a001d7e8-860f6bfa.webp" },
+    { "name": "Checkered",      "img": "assets/Checkered_53fed6c8-59c8-4d70-8-d12bee1a.webp", "sw": "assets/Kaching-Bundles-Checkered_a9ee-ee02197c.webp" },
+    { "name": "Light Palms",    "img": "assets/Light_Palms_7dcf7642-bc26-49d4-070e2505.webp", "sw": "assets/Kaching-Bundles-Light_Palms_b2-c1219c68.webp" },
+    { "name": "Blue Sailboat",  "img": "assets/Blue_Sailboat-27fbf801.webp",                 "sw": "assets/Kaching-Bundles-Light_Sailboat-b78175a4.webp" },
+    { "name": "Black Sailboat", "img": "assets/Black_Sailboat_3d471a71-9ec3-4-d5a27c24.webp", "sw": "assets/Kaching-Bundles-Black_Sailboat-d355a5f1.webp" },
+    { "name": "Floral",         "img": "assets/Floral_d06564d8-2832-45db-8312-065ab69a.webp", "sw": "assets/Kaching-Bundles-Floral_-_Swatc-201855b2.webp" },
+    { "name": "Cotton Candy",   "img": "assets/Cotton_Candy_b443f998-4176-42c-acf435d5.webp", "sw": "assets/Kaching-Bundles-Cotton_Candy_--f812f20c.webp" },
+    { "name": "Leopard",        "img": "assets/Leopard_164d9f19-4fe4-4e98-808-0d37dfda.webp", "sw": "assets/Kaching-Bundles-Light_Leopard_-1980a36e.webp" },
+    { "name": "Carnival",       "img": "assets/Carnival_80280816-05c3-43f2-87-b488a0f5.webp", "sw": "assets/Kaching-Bundles-Carnival_121f0-d21e4e2d.webp" },
+    { "name": "Blue",           "img": "assets/Blue_7b382a01-b6cc-402b-a10e-3-5a6d1e69.webp", "sw": "assets/Kaching-Bundles-Blue_363a34d0--d9f277df.webp" },
+    { "name": "Brown",          "img": "assets/Brown_6cf741ed-404f-451e-94b4--fd7d4038.webp", "sw": "assets/Kaching-Bundles-Brown_95db17c9-2e424802.webp" },
+    { "name": "Green",          "img": "assets/Green_c0a66ccd-5191-4aa3-98de--05bb401b.webp", "sw": "assets/Kaching-Bundles-Green_7113f580-90337360.webp" }
+  ],
+  "gallery": [
+    "assets/Black_b41f3edc-b053-4e73-bce7--6b58fb09.webp",
+    "assets/Updated_Image_e2fe849f-7280-43-be710c23.webp",
+    "assets/3dc8d10e4c98452d9d5141625a8ff6-529c4a79.webp",
+    "assets/New_Image-00612c34.webp",
+    "assets/Testimonial_Image-76d790ac.webp",
+    "assets/Checkered_53fed6c8-59c8-4d70-8-d12bee1a.webp"
+  ]
+}
+</script>
+
+<style>
+:root{
+  --ink:#2E2A39;
+  --ink-soft:rgba(46,42,57,.62);
+  --line:rgba(46,42,57,.12);
+  --bg:#ffffff;
+  --accent:#84B3DF;
+  --accent-600:#6c9fd0;
+  --accent-soft:#B7CCDF;
+  --accent-bg:#F5FBFF;
+  --accent-band:#9CC0E4;
+  --lilac:#F0EEFF;
+  --sale:#E1544B;
+  --radius:12px;
+  --radius-sm:6px;
+  --maxw:1180px;
+  --font:'Poppins',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.15}
+
+/* announcement */
+.announce{background:var(--ink);color:#fff;text-align:center;font-size:12.5px;font-weight:600;letter-spacing:.14em;padding:9px 12px;text-transform:uppercase}
+
+/* sub-bar azul (social + garantia) */
+.subbar{position:relative;background:var(--accent-soft);padding:8px 20px;min-height:38px;display:flex;align-items:center;justify-content:center}
+.subbar .socials{position:absolute;left:20px;top:50%;transform:translateY(-50%);display:flex;gap:16px;font-size:15px;color:var(--ink)}
+.subbar .socials a{display:inline-flex;line-height:0;opacity:.85;transition:opacity .15s}
+.subbar .socials a:hover{opacity:1}
+.subbar .guarantee-text{color:#fff;font-weight:700;font-size:12.5px;letter-spacing:.02em}
+
+/* header */
+.header{border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:40}
+.header .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
+.menu-btn{justify-self:start;background:none;border:none;cursor:pointer;padding:8px;display:flex;flex-direction:column;gap:5px;width:40px}
+.menu-btn span{display:block;height:2px;width:22px;background:var(--ink);border-radius:2px;transition:transform .2s,opacity .2s}
+.logo{grid-column:2;font-weight:800;font-size:26px;letter-spacing:-.03em}
+
+/* drawer do menu */
+.drawer-overlay{position:fixed;inset:0;background:rgba(46,42,57,.4);opacity:0;visibility:hidden;transition:opacity .25s;z-index:50}
+.drawer-overlay.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;left:0;height:100%;width:290px;max-width:82vw;background:#fff;transform:translateX(-100%);transition:transform .25s ease;z-index:51;padding:24px;box-shadow:2px 0 24px rgba(0,0,0,.12)}
+.drawer.open{transform:translateX(0)}
+.drawer .close{background:none;border:none;font-size:26px;cursor:pointer;color:var(--ink);float:right;line-height:1}
+.drawer h3{font-size:18px;margin-bottom:22px}
+.drawer a{display:block;padding:13px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px}
+
+/* product */
+.product{padding:34px 0 10px}
+.product-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+.gallery-col{position:sticky;top:82px;align-self:start}
+.gallery-main{background:var(--accent-bg);border-radius:var(--radius);overflow:hidden;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.gallery-main img{width:100%;height:100%;object-fit:cover}
+.thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+.thumb{width:74px;height:74px;border-radius:8px;overflow:hidden;border:2px solid transparent;cursor:pointer;background:var(--accent-bg);transition:border-color .15s}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.active{border-color:var(--accent)}
+
+.pill-social{display:inline-flex;align-items:center;gap:10px;background:var(--accent-bg);border:1px solid var(--line);border-radius:40px;padding:7px 14px 7px 8px;font-size:12.5px;color:var(--ink-soft);margin-bottom:16px}
+.avatars{display:flex}
+.avatars span{width:26px;height:26px;border-radius:50%;border:2px solid #fff;margin-left:-9px;background-size:cover;background-position:center}
+.avatars span:first-child{margin-left:0}
+.pill-social b{color:var(--ink)}
+
+h1.title{font-size:34px;font-weight:600;margin-bottom:8px}
+.stars-row{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink-soft);padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.stars{color:#F5A623;letter-spacing:2px;font-size:15px}
+.lede{font-weight:600;font-size:16.5px;margin-bottom:6px}
+.desc{color:var(--ink-soft);margin-bottom:22px}
+
+.opt-label{font-weight:600;font-size:14px;margin-bottom:10px}
+.opt-label span{color:var(--ink-soft);font-weight:500}
+.swatches{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+.swatch{width:40px;height:40px;border-radius:50%;overflow:hidden;border:2px solid var(--line);cursor:pointer;padding:0;background:#fff;transition:transform .12s,border-color .12s}
+.swatch img{width:100%;height:100%;object-fit:cover}
+.swatch:hover{transform:translateY(-2px)}
+.swatch.active{border-color:var(--ink);box-shadow:0 0 0 2px #fff inset}
+
+/* bundles */
+.bundle-title{text-align:center;font-weight:700;letter-spacing:.03em;color:var(--accent-600);margin:4px 0 14px;font-size:14px}
+.bundle-title .timer{display:inline-block;background:var(--ink);color:#fff;border-radius:6px;padding:2px 8px;font-variant-numeric:tabular-nums;margin-left:6px}
+.bundle{position:relative;border:1.5px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:12px;cursor:pointer;transition:border-color .15s,background .15s;background:#fafbfc}
+.bundle.active{border-color:var(--accent);background:#fff;box-shadow:0 6px 20px rgba(132,179,223,.18)}
+.bundle-head{display:flex;align-items:center;gap:12px}
+.radio{width:20px;height:20px;border-radius:50%;border:2px solid var(--accent-soft);flex:0 0 auto;position:relative}
+.bundle.active .radio{border-color:var(--accent)}
+.bundle.active .radio::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--accent)}
+.bundle-name{font-weight:700;font-size:17px}
+.badge-off{background:var(--accent-soft);color:#2b4a68;font-size:11px;font-weight:700;padding:3px 8px;border-radius:20px}
+.freeship{font-size:12px;color:var(--ink-soft);font-weight:600;margin-left:32px;margin-top:2px}
+.bundle-price{margin-left:auto;text-align:right;white-space:nowrap}
+.bundle-price .now{font-weight:700;font-size:18px}
+.bundle-price .was{color:var(--sale);text-decoration:line-through;font-size:13px;margin-left:5px}
+.tag-popular{position:absolute;top:-11px;right:14px;background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.08em;padding:3px 10px;border-radius:20px;text-transform:uppercase}
+.bundle-colors{margin-top:14px;padding-top:14px;border-top:1px dashed var(--line);display:none;gap:10px;flex-direction:column}
+.bundle.active .bundle-colors.show{display:flex}
+.color-row{display:flex;align-items:center;gap:12px}
+.color-row .n{font-size:13px;color:var(--ink-soft);width:20px}
+.selectbox{position:relative;flex:1}
+.selectbox select{width:100%;appearance:none;font-family:var(--font);font-size:14px;font-weight:500;color:var(--ink);padding:11px 38px 11px 42px;border:1.5px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+.selectbox .sw-preview{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;overflow:hidden;border:1px solid var(--line);pointer-events:none}
+.selectbox .sw-preview img{width:100%;height:100%;object-fit:cover}
+.selectbox .caret{position:absolute;right:14px;top:50%;transform:translateY(-50%);pointer-events:none;color:var(--ink-soft)}
+
+.atc{width:100%;background:var(--accent);color:#fff;border:none;font-family:var(--font);font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.04em;padding:17px;border-radius:8px;cursor:pointer;margin-top:8px;transition:background .15s,transform .05s}
+.atc:hover{background:var(--accent-600)}
+.atc:active{transform:scale(.99)}
+.ship-pill{display:flex;align-items:center;justify-content:center;gap:8px;background:var(--accent-bg);border:1px solid var(--line);border-radius:8px;padding:11px;margin-top:12px;font-size:13px;font-weight:600}
+.worldwide{text-align:center;font-size:12px;color:var(--ink-soft);margin-top:12px;font-weight:600}
+
+/* accordions */
+.accordions{margin-top:26px;border-top:1px solid var(--line)}
+.accordions details{border-bottom:1px solid var(--line)}
+.accordions summary{list-style:none;cursor:pointer;font-weight:600;font-size:15px;padding:16px 2px;display:flex;justify-content:space-between;align-items:center}
+.accordions summary::-webkit-details-marker{display:none}
+.accordions summary::after{content:"+";font-size:20px;color:var(--ink-soft);font-weight:400}
+.accordions details[open] summary::after{content:"–"}
+.accordions .acc-body{padding:0 2px 18px;color:var(--ink-soft);font-size:14px}
+
+/* image-with-text */
+.iwt{padding:56px 0}
+.iwt .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.iwt.alt .wrap{direction:rtl}
+.iwt.alt .iwt-text{direction:ltr}
+.iwt.alt .iwt-img{direction:ltr}
+.iwt-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:1/1;background:var(--accent-bg)}
+.iwt-img img{width:100%;height:100%;object-fit:cover}
+.iwt h2{font-size:30px;font-weight:700;margin-bottom:16px}
+.iwt p{color:var(--ink-soft);margin-bottom:14px;font-size:15.5px}
+.iwt.soft{background:var(--accent-bg)}
+
+/* guarantee */
+.guarantee{background:var(--accent-band);color:#fff;text-align:center;padding:44px 20px;margin:20px auto;max-width:var(--maxw);border-radius:var(--radius)}
+.guarantee h2{font-size:26px;font-weight:700;margin-bottom:10px}
+.guarantee p{max-width:620px;margin:0 auto;opacity:.95}
+
+/* reviews (Loox-style) */
+.reviews2{padding:50px 0}
+.rv-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:26px}
+.rv-summary{display:flex;align-items:center;gap:12px}
+.rv-summary .stars{color:#F5A623;font-size:22px;letter-spacing:2px}
+.rv-summary .num{font-size:15px;color:var(--ink);font-weight:500}
+.rv-actions{display:flex;gap:12px;align-items:center}
+.rv-write{border:1px solid var(--line);border-radius:8px;padding:11px 18px;font-weight:600;font-size:14px;background:#fff;cursor:pointer;font-family:var(--font);color:var(--ink)}
+.rv-write:hover{background:var(--accent-bg)}
+.rv-filter{border:1px solid var(--line);border-radius:8px;width:44px;height:44px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink-soft)}
+.rv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.rv-card{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.rv-card .ph{aspect-ratio:1/1;overflow:hidden;background:var(--accent-bg)}
+.rv-card .ph img{width:100%;height:100%;object-fit:cover}
+.rv-card .rvbody{padding:14px}
+.rv-card .st{color:#F5A623;font-size:13px;letter-spacing:1px}
+.rv-card .au{font-weight:700;font-size:14px;margin-top:7px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.rv-card .vf{font-size:11px;color:#2FA968;font-weight:600;display:inline-flex;align-items:center;gap:3px}
+.rv-card .tx{font-size:13px;color:var(--ink-soft);margin-top:7px;line-height:1.5}
+.rv-more{display:block;margin:30px auto 0;border:1.5px solid var(--ink);background:#fff;color:var(--ink);border-radius:8px;padding:13px 32px;font-weight:600;cursor:pointer;font-family:var(--font);font-size:14px}
+.rv-more:hover{background:var(--ink);color:#fff}
+@media(max-width:1024px){.rv-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.rv-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+@media(max-width:460px){.rv-grid{grid-template-columns:1fr}}
+
+/* newsletter + footer */
+.newsletter{background:#fff;border-top:1px solid var(--line);padding:46px 0;text-align:center}
+.newsletter h2{font-size:22px;font-weight:700;margin-bottom:6px}
+.newsletter p{color:var(--ink-soft);font-size:14px;margin-bottom:18px}
+.nl-form{display:flex;max-width:420px;margin:0 auto;gap:0}
+.nl-form input{flex:1;border:1.5px solid var(--line);border-right:none;border-radius:8px 0 0 8px;padding:13px 16px;font-family:var(--font);font-size:14px}
+.nl-form button{background:var(--ink);color:#fff;border:none;padding:0 22px;border-radius:0 8px 8px 0;cursor:pointer;font-size:18px}
+.footer{background:#A7C0DA;color:#fff;padding:48px 0 26px}
+.footer-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px}
+.footer h3{font-size:15px;letter-spacing:-.01em;margin-bottom:15px;font-weight:700;color:#fff}
+.footer p{font-size:13.5px;color:rgba(255,255,255,.9);margin-bottom:10px}
+.footer p b{color:#fff}
+.footer-cols>div>a{font-size:14px;color:rgba(255,255,255,.92);margin-bottom:12px;display:block;font-weight:500}
+.footer .socials{display:flex;gap:16px;margin-top:16px;font-size:18px}
+.footer .socials a{color:#fff;opacity:.9;display:inline-flex;line-height:0}
+.footer .socials a:hover{opacity:1}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.28);margin-top:34px;padding-top:24px}
+.fb-top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:18px}
+.locale .lbl{font-size:12.5px;color:rgba(255,255,255,.85);margin-bottom:9px;display:block}
+.locale-box{display:inline-flex;align-items:center;gap:12px;border:1px solid rgba(255,255,255,.55);border-radius:6px;padding:10px 15px;font-size:13px;font-weight:500;background:transparent;cursor:pointer;color:#fff}
+.pays{display:flex;gap:6px;flex-wrap:wrap}
+.pay{width:38px;height:24px;border-radius:4px;background:#fff;border:1px solid rgba(0,0,0,.1);display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
+.pay.amex{background:#1F72CF;border-color:#1F72CF}
+.pay b{font-size:10.5px;font-weight:800;letter-spacing:.3px;line-height:1}
+.pay .gpay{font-size:10px;font-weight:600;color:#5F6368;margin-left:2px}
+.fb-links{margin-top:22px;font-size:12.5px;color:rgba(255,255,255,.85);display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.fb-links a{color:rgba(255,255,255,.85)}
+.fb-links .sep{opacity:.5}
+.pays .pay-ic{display:block;border-radius:4px}
+
+@media(max-width:860px){
+  .product-grid{grid-template-columns:1fr;gap:24px}
+  .gallery-col{position:static;top:auto}
+  .subbar .socials{position:static;transform:none}
+  .subbar{gap:14px}
+  .iwt .wrap{grid-template-columns:1fr;gap:22px}
+  .iwt.alt .wrap{direction:ltr}
+  .iwt{padding:38px 0}
+  h1.title{font-size:28px}
+  .iwt h2{font-size:24px}
+  .footer-cols{grid-template-columns:1fr;gap:26px}
+  .reviews .big{font-size:44px}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">Summer Sale — Ending Soon</div>
+
+<div class="subbar">
+  <span class="socials">
+    <a href="#" aria-label="Facebook"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+    <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16Zm0 3.68a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg></a>
+    <a href="#" aria-label="TikTok"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.2v12.9a2.6 2.6 0 0 1-2.6 2.44 2.6 2.6 0 0 1-.42-5.16v-3.24a5.78 5.78 0 1 0 6.22 5.77V9.01a7.5 7.5 0 0 0 4.36 1.39V7.2a4.28 4.28 0 0 1-3.3-1.38Z"/></svg></a>
+  </span>
+  <span class="guarantee-text">90 Day Money-back Guarantee!</span>
+</div>
+
+<header class="header">
+  <div class="wrap">
+    <button class="menu-btn" aria-label="Menu" onclick="toggleDrawer(true)"><span></span><span></span><span></span></button>
+    <div class="logo">Bambora</div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawerOverlay" onclick="toggleDrawer(false)"></div>
+<nav class="drawer" id="drawer" aria-label="Menu">
+  <button class="close" aria-label="Fechar" onclick="toggleDrawer(false)">×</button>
+  <h3>Menu</h3>
+  <a href="#">Home</a>
+  <a href="#">Shop All</a>
+  <a href="#">Our Story</a>
+  <a href="#">Reviews</a>
+  <a href="mailto:support@bamboraco.com">Contact</a>
+</nav>
+
+<!-- ================= PRODUCT ================= -->
+<section class="product">
+  <div class="wrap product-grid">
+    <!-- gallery -->
+    <div class="gallery-col">
+      <div class="gallery-main"><img id="mainImg" src="assets/Black_b41f3edc-b053-4e73-bce7--6b58fb09.webp" alt="Bambora Sling Carrier"></div>
+      <div class="thumbs" id="thumbs"></div>
+    </div>
+    <!-- info -->
+    <div>
+      <div class="pill-social">
+        <span class="avatars">
+          <span style="background-image:url('assets/691a5aa89d2c452f94e1dc9003ec78-42a0e3c4.webp')"></span>
+          <span style="background-image:url('assets/d8010efad9d34dbbb44bc2191abfb6-f16d716b.webp')"></span>
+          <span style="background-image:url('assets/113da3a54293473c973058a48cd7d3-846c763f.webp')"></span>
+        </span>
+        <span><b>Sarah F.</b> and <b>150,000+</b> people purchased</span>
+      </div>
+
+      <h1 class="title">Bambora Sling Carrier</h1>
+      <div class="stars-row"><span class="stars">★★★★★</span> <span><b style="color:var(--ink)">4.8</b> From 3,000+ Reviews</span></div>
+
+      <p class="lede">The Viral Carrier Made By Real Parents</p>
+      <p class="desc">Designed to keep your little one close while giving your arms, back and wrists the relief they deserve.</p>
+
+      <div class="opt-label">Color: <span id="colorName">Black</span></div>
+      <div class="swatches" id="swatches"></div>
+
+      <div class="bundle-title">SUMMER SALE! <span class="timer" id="timer">09:59</span></div>
+
+      <!-- Buy 1 -->
+      <div class="bundle active" data-bundle="b1" onclick="selectBundle('b1')">
+        <div class="bundle-head">
+          <span class="radio"></span>
+          <span class="bundle-name">Buy 1</span>
+          <span class="badge-off">71% OFF</span>
+          <span class="bundle-price"><span class="now">€9,99</span><span class="was">€34,99</span></span>
+        </div>
+      </div>
+
+      <!-- Buy 2 -->
+      <div class="bundle" data-bundle="b2" onclick="selectBundle('b2')">
+        <span class="tag-popular">Most Popular</span>
+        <div class="bundle-head">
+          <span class="radio"></span>
+          <span class="bundle-name">Buy 2</span>
+          <span class="badge-off">2ND FREE</span>
+          <span class="bundle-price"><span class="now">€9,99</span><span class="was">€69,98</span></span>
+        </div>
+        <div class="freeship">+ FREE Shipping</div>
+        <div class="bundle-colors" id="b2colors">
+          <div class="color-row">
+            <span class="n">#1</span>
+            <div class="selectbox">
+              <span class="sw-preview"><img id="sw1" src=""></span>
+              <select id="sel1" onchange="onSelColor(1,this.value)"></select>
+              <span class="caret">▾</span>
+            </div>
+          </div>
+          <div class="color-row">
+            <span class="n">#2</span>
+            <div class="selectbox">
+              <span class="sw-preview"><img id="sw2" src=""></span>
+              <select id="sel2" onchange="onSelColor(2,this.value)"></select>
+              <span class="caret">▾</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="atc" id="atc" type="button" onclick="addToCart()">ADD TO CART • €9,99</button>
+      <div class="ship-pill">🌍 &nbsp;Fast &amp; Tracked Shipping Worldwide</div>
+      <div class="worldwide">Loved By 150,000+ Worldwide!</div>
+
+      <!-- accordions -->
+      <div class="accordions">
+        <details><summary>Product Info</summary><div class="acc-body"><b>Hassle-Free Carrying</b> — keeps your little one close while you get things done. <b>All-Day Comfort</b> with padded shoulder support and breathable cotton. <b>One Sling, Endless Uses</b> — folds small enough for your diaper bag. <b>Safe and Adjustable</b> with a secure safety buckle and adjustable straps that grow with your baby.</div></details>
+        <details><summary>Material</summary><div class="acc-body">The inside lining where baby/toddler sits is made of 100% cotton for softness and comfort. The outer shell is a durable poly/cotton blend, designed for strength and longevity.</div></details>
+        <details><summary>Back, Neck &amp; Wrist Pain</summary><div class="acc-body">Designed with padded shoulders and smart weight distribution to relieve pressure on your arms, shoulders, and back — even during long wear.</div></details>
+        <details><summary>Velcro Babies</summary><div class="acc-body">Lets your Velcro Baby stay happy on your hip while giving your arms a break. No more constant holding — just relief for both of you.</div></details>
+        <details><summary>Age &amp; Weight Requirement</summary><div class="acc-body">Designed to grow with your little one. Suitable for any age within these weight guidelines: <b>Minimum 10lbs</b>, <b>Maximum 50lbs</b>.</div></details>
+        <details><summary>Shipping &amp; Returns</summary><div class="acc-body">Tracked shipping on all orders. Shipping times 5–8 days, processing 1 day. 90-day money-back guarantee — if you are unhappy, contact us within 90 days for a full refund, no questions asked.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMAGE + TEXT ============ -->
+<section class="iwt">
+  <div class="wrap">
+    <div class="iwt-text">
+      <h2>Carry For Longer Without The Struggle</h2>
+      <p>Holding your little one all day adds up fast. Sore arms, aching shoulders, tired legs.</p>
+      <p>The Bambora Sling evenly distributes the weight across your hips and shoulders, so you can move freely, stay close, and actually enjoy the moment — instead of counting down until you can put them down.</p>
+    </div>
+    <div class="iwt-img"><img src="assets/New_Image-00612c34.webp" alt="Parent carrying baby in Bambora sling"></div>
+  </div>
+</section>
+
+<section class="iwt alt soft">
+  <div class="wrap">
+    <div class="iwt-text">
+      <h2>Built For Convenience</h2>
+      <p>When your baby wants to be held but life doesn't pause, this sling steps in.</p>
+      <p>It keeps your little one snug against you while allowing you to shop, cook, clean or just drink your coffee.</p>
+    </div>
+    <div class="iwt-img"><img src="assets/3dc8d10e4c98452d9d5141625a8ff6-529c4a79.webp" alt="Parent shopping with baby in sling"></div>
+  </div>
+</section>
+
+<section class="iwt">
+  <div class="wrap">
+    <div class="iwt-text">
+      <h2>Join Our Sling Community!</h2>
+      <p>Stay close, move freely, and discover why thousands of parents are raving about the sling that changed their daily routine.</p>
+    </div>
+    <div class="iwt-img"><img src="assets/Testimonial_Image-76d790ac.webp" alt="Loved by 150,000+ parents"></div>
+  </div>
+</section>
+
+<!-- ============ GUARANTEE ============ -->
+<div class="guarantee">
+  <h2>Love it or Get Your Money Back!</h2>
+  <p>Try it risk-free for 90 days — if you don't love it, we'll give you a full refund. No stress, no questions asked!</p>
+</div>
+
+<!-- ============ REVIEWS (Loox real, 29 fotos) ============ -->
+<section class="reviews2" id="reviews">
+  <div class="wrap">
+    <div class="rv-head">
+      <div class="rv-summary">
+        <span class="stars">★★★★★</span>
+        <span class="num">2,626 Reviews</span>
+      </div>
+      <div class="rv-actions">
+        <button class="rv-write" type="button" onclick="alert('Formulário de avaliação (placeholder)')">Write a review</button>
+        <div class="rv-filter" title="Filtrar" role="button" tabindex="0">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+        </div>
+      </div>
+    </div>
+    <div class="rv-grid" id="rvGrid"></div>
+    <button class="rv-more" id="rvMore" type="button">Show more reviews</button>
+  </div>
+</section>
+<script id="reviews-data" type="application/json">[{"author":"Amanda F.","body":"I'm so thankful! She is such a velcro baby and now I can actually get things gone around the house! Thank you Bambora!","age":"12 months old","file":"assets/reviews/r1.webp"},{"author":"Kate W.","body":"This baby sling is amazing. You have to get one","age":"","file":"assets/reviews/r2.webp"},{"author":"Shelby B.","body":"I bought two of these for my grandsons and it’s a game changer. Let me tell you they love it. It fits everyone in our family to hold them from me being 5’6” to my husband who is 6’ 4”","age":"","file":"assets/reviews/r3.webp"},{"author":"Lana W.","body":"I absolutely love this baby sling carrier! As a mom to a 6 month old, it’s been a game changer. It’s easy to put on, easy to get baby in and out, and super comfortable. I also love the patterns and how convenient it is for everyday use.","age":"","file":"assets/reviews/r4.webp"},{"author":"Tina V.","body":"This sling has saved us as grandparents to a 10.5 month old 24 pound boy! He is active and a hip baby:) I can cook and clean up with him. As a grandparent it's a must have !!!! It saves your back, shoulders, and arm muscles! It's strong and easy to carry the toddler to the car or anywhere 🙏🏼🙏🏼🙌🏼🙌🏼🙌🏼🙌🏼","age":"","file":"assets/reviews/r5.webp"},{"author":"Anamaria A.","body":"Granddaughter love it","age":"","file":"assets/reviews/r6.webp"},{"author":"Maegan B.","body":"I am absolutely loving our two new slings. They are so comfortable for both mom and baby and take so much weight off mommas arms and back. This is a game changer if you have a Velcro baby like me!!","age":"","file":"assets/reviews/r7.webp"},{"author":"Kortney S.","body":"I love love love this sling carrier. It’s the best brand I have found so far, comfortable, stylish, easy to use and so convenient. No matter if I’m running in the store or just carrying my Velcro baby around the house his eyes light up and he gets so excited as soon as I put it on. We love bambora!","age":"","file":"assets/reviews/r8.webp"},{"author":"Kylie B.","body":"My boy is 7 months and constantly wants to be held but also put down at the exact same time to explore.... He constantly has his head on a swivel looking around.... it's a struggle holding him because he keeps leaning in odd directions. This carrier has been a total game changer, I hoenstly am so thankful for bambora creating such an amazing product for real parent struggles","age":"","file":"assets/reviews/r9.webp"},{"author":"Alexa M.","body":"This carrier is perfect in so many ways! It saves my arm from my almost 20lb 10 month old, is comfortable for him, and so easy to get him into it by myself unlike most carriers I've tried. I was alittle unsure about it since it was a link from Facebook but they shipped quickly and kept me updated. So glad I got this and I've already recommended it to other mom's I've run into.","age":"","file":"assets/reviews/r10.webp"},{"author":"Nathali C.","body":"We love ours! 10/10 purchase ⭐️","age":"","file":"assets/reviews/r11.webp"},{"author":"Britney B.","body":"We LOVE our Bambora carrier. As a busy mom with a busy baby girl, this carrier has saved me more times than I can count. My little one doesn’t really like the full carriers because they pinch her legs (she’s a 99%tile baby). So this one was the perfect fit. She enjoys it and it’s super comfortable for me as well. I love the color and how lightweight + easy to use it is. Definitely my favorite baby","age":"","file":"assets/reviews/r12.webp"},{"author":"Kelsey M.","body":"After my c section I have had major problems with healing and back pain. This is the only carrier that lets me keep my baby close and transfer her from car to house! Has been a life saver.","age":"","file":"assets/reviews/r13.webp"},{"author":"Tiffany Y.","body":"My lil has sensitive feet and doesn't like socks/shoes so I carry him a lot when we go places, we decided to try these. Just by first try both me an my toddler loved it! First I noticed how nice his bottom just sits in it and he's on my hip as I would naturally have him. Second best thing is the material! It's sturdy and well made with comfortable padded straps an really pretty patters. Third afte","age":"","file":"assets/reviews/r14.webp"},{"author":"Jessica C.","body":"I love it my baby is 3 months and it holds him in nice and comfy! I can literally do anything now, clean, cook all hands free! Thank you!","age":"","file":"assets/reviews/r15.webp"},{"author":"Marlee G.","body":"Bought this for when my mom watches my newborn since most carriers make him sweaty. I deffo can vouch for the quality.","age":"","file":"assets/reviews/r16.webp"},{"author":"Rosario T.","body":"I have an 8 month old chunk- he weighs 30 lbs! And he wants to be held all the time! This has SAVED my arms lol!","age":"","file":"assets/reviews/r17.webp"},{"author":"Simone G.","body":"These are awesome. My 6 month old is DENSE so my arms are saved now lmfao","age":"","file":"assets/reviews/r18.webp"},{"author":"Halee M.","body":"I have two and they have been great! One for my cling on bub who's 11mo and one for my 5yro when she's feeling clingy or wants to be carried if she hurts herself. It helps my center of gravity so so much as I have dyspraxia so normal carriers have always been a bit awkward for me to use alone. But also trying to carry my albeit light 5yro and comparably heavy 11mo is quite the challenge sometimes ","age":"","file":"assets/reviews/r19.webp"},{"author":"Tayler T.","body":"it works so well, my baby gets so hot in the traditional carriers so this has been a life saver. 5 stars from me!","age":"","file":"assets/reviews/r20.webp"},{"author":"Dallas L.","body":"LOVEEEE this carrier, absolute freedom! Bambora really do understand parent problems. 10/10","age":"","file":"assets/reviews/r21.webp"},{"author":"Aubree B.","body":"I have one and omg !! The best, im ordering another one incase i lose it. i use it with both of my little chunks and they love it, saves my back pain.","age":"","file":"assets/reviews/r22.webp"},{"author":"Emerald J.","body":"I use 2 at a time with twins! honestly amazing. I thought it would dig in but doesnt at all and now I can carry them both so easily","age":"","file":"assets/reviews/r23.webp"},{"author":"Odalis S.","body":"Haven’t liked any carrier so far. Been using the waist carrier with the seat for some time now but my back is killing me, my baby is a chunker and is getting HEAVY lol. This sling has been great for preventing back pains. It's also so easy to pick baby up and is ideal for grocery trips etc","age":"","file":"assets/reviews/r24.webp"},{"author":"Rosemary M.","body":"My husband ordered this to use with our little boy & it has been so helpful!! 🫶🏻","age":"","file":"assets/reviews/r25.webp"},{"author":"Jasmine H.","body":"You NEED this sling! I wear it on errands, around the house, even made dinner with her in it the other night. Zero slipping, no weird adjusting every 5 seconds, and she actually likes being in it. Highly recommend if your kid’s velcro and your spine’s hanging on by a thread.","age":"","file":"assets/reviews/r26.webp"},{"author":"Dasia K.","body":"saved my life at the grocery store! If I could put higher tha 5 stars I would!","age":"","file":"assets/reviews/r27.webp"},{"author":"Kacey J.","body":"Did school drop-off, grocery run, and a full meltdown in the produce aisle… all with her strapped in and both my hands free 😂 Honestly didn’t think a carrier could be this comfy and cute. 10/10 mom hack.","age":"","file":"assets/reviews/r28.webp"},{"author":"Karen M.","body":"Currently 8 months pregnant, toddler glued to me 24/7, and this sling is the only reason I'm surviving parking lots and grocery trips 😅 Easy on, easy off, doesn’t crush my bump, and my son actually asks to go in it now. Wish I found it sooner!","age":"","file":"assets/reviews/r29.webp"}]</script>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="newsletter">
+  <div class="wrap">
+    <h2>Subscribe to our emails</h2>
+    <p>Be the first to know about new collections and exclusive offers.</p>
+    <form class="nl-form" onsubmit="event.preventDefault();this.reset();alert('Inscrito! (placeholder)')">
+      <input type="email" placeholder="Email" required>
+      <button type="submit">→</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-cols">
+      <div>
+        <h3>About Us</h3>
+        <p>At <b>Bambora</b>, we design carriers that work with you through parenthood's beautiful, busy moments…</p>
+        <p>From newborn snuggles to active toddler days!</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16Zm0 3.68a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32Zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm6.41-10.41a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0Z"/></svg></a>
+          <a href="#" aria-label="TikTok"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82a4.28 4.28 0 0 1-1.06-2.82h-3.2v12.9a2.6 2.6 0 0 1-2.6 2.44 2.6 2.6 0 0 1-.42-5.16v-3.24a5.78 5.78 0 1 0 6.22 5.77V9.01a7.5 7.5 0 0 0 4.36 1.39V7.2a4.28 4.28 0 0 1-3.3-1.38Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3>Need To Get In Touch?</h3>
+        <p>Need to get in touch? Contact us at <b>support@bamboraco.com</b></p>
+        <p>Our customer support team are available <b>24/7</b> to ensure you have the best Bambora experience!</p>
+      </div>
+      <div>
+        <a href="#">Terms of Service</a>
+        <a href="#">Shipping Policy</a>
+        <a href="#">Refund Policy</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="fb-top">
+        <div class="locale">
+          <span class="lbl">Country/region</span>
+          <div class="locale-box">EUR&nbsp;€ <span style="opacity:.55">▾</span></div>
+        </div>
+        <div class="pays">
+          <svg class="pay-ic" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-visa"><title id="pi-visa">Visa</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"></rect><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#142FBD"></path><path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#1532CB"></path><path d="M29.5944 10.2167H29.2778C28.8556 11.2722 28.5389 11.8 28.2222 13.3833H30.2278C29.9111 11.8 29.9111 11.0611 29.5944 10.2167V10.2167ZM32.6556 16.4444H30.8611C30.7556 16.4444 30.7556 16.4444 30.65 16.3389L30.4389 15.3889L30.3333 15.1778H27.8C27.6944 15.1778 27.5889 15.1778 27.5889 15.3889L27.2722 16.3389C27.2722 16.4444 27.1667 16.4444 27.1667 16.4444H24.95L25.1611 15.9167L28.2222 8.73889C28.2222 8.21111 28.5389 8 29.0667 8H30.65C30.7556 8 30.8611 8 30.8611 8.21111L32.3389 15.0722C32.4444 15.4944 32.55 15.8111 32.55 16.2333C32.6556 16.3389 32.6556 16.3389 32.6556 16.4444V16.4444ZM18.5111 16.1278L18.9333 14.2278C19.0389 14.2278 19.1444 14.3333 19.1444 14.3333C19.8833 14.65 20.6222 14.8611 21.3611 14.7556C21.5722 14.7556 21.8889 14.65 22.1 14.5444C22.6278 14.3333 22.6278 13.8056 22.2056 13.3833C21.9944 13.1722 21.6778 13.0667 21.3611 12.8556C20.9389 12.6444 20.5167 12.4333 20.2 12.1167C18.9333 11.0611 19.3556 9.58333 20.0944 8.84444C20.7278 8.42222 21.0444 8 21.8889 8C23.1556 8 24.5278 8 25.1611 8.21111H25.2667C25.1611 8.84444 25.0556 9.37222 24.8444 10.0056C24.3167 9.79444 23.7889 9.58333 23.2611 9.58333C22.9444 9.58333 22.6278 9.58333 22.3111 9.68889C22.1 9.68889 21.9944 9.79444 21.8889 9.9C21.6778 10.1111 21.6778 10.4278 21.8889 10.6389L22.4167 11.0611C22.8389 11.2722 23.2611 11.4833 23.5778 11.6944C24.1056 12.0111 24.6333 12.5389 24.7389 13.1722C24.95 14.1222 24.6333 14.9667 23.7889 15.6C23.2611 16.0222 23.05 16.2333 22.3111 16.2333C20.8333 16.2333 19.6722 16.3389 18.7222 16.0222C18.6167 16.2333 18.6167 16.2333 18.5111 16.1278V16.1278ZM14.8167 16.4444C14.9222 15.7056 14.9222 15.7056 15.0278 15.3889C15.5556 13.0667 16.0833 10.6389 16.5056 8.31667C16.6111 8.10556 16.6111 8 16.8222 8H18.7222C18.5111 9.26667 18.3 10.2167 17.9833 11.3778C17.6667 12.9611 17.35 14.5444 16.9278 16.1278C16.9278 16.3389 16.8222 16.3389 16.6111 16.3389L14.8167 16.4444ZM5 8.21111C5 8.10556 5.21111 8 5.31667 8H8.90556C9.43333 8 9.85556 8.31667 9.96111 8.84444L10.9111 13.4889C10.9111 13.5944 10.9111 13.5944 11.0167 13.7C11.0167 13.5944 11.1222 13.5944 11.1222 13.5944L13.3389 8.21111C13.2333 8.10556 13.3389 8 13.4444 8H15.6611C15.6611 8.10556 15.6611 8.10556 15.5556 8.21111L12.2833 15.9167C12.1778 16.1278 12.1778 16.2333 12.0722 16.3389C11.9667 16.4444 11.7556 16.3389 11.5444 16.3389H9.96111C9.85556 16.3389 9.75 16.3389 9.75 16.1278L8.06111 9.58333C7.85 9.37222 7.53333 9.05556 7.11111 8.95C6.47778 8.63333 5.31667 8.42222 5.10556 8.42222L5 8.21111Z" fill="white"></path></svg>
+          <svg class="pay-ic" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-master"><title id="pi-master">Mastercard</title><rect x=".5" y=".5" width="37" height="23" rx="2.5" stroke="#000" stroke-opacity=".07" fill="none"></rect><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#1C1C1C"></path><path d="M35 1C36.1 1 37 1.9 37 3V21C37 22.1 36.1 23 35 23H3C1.9 23 1 22.1 1 21V3C1 1.9 1.9 1 3 1H35Z" fill="#232323"></path><path d="M14.6364 19.2727C18.8538 19.2727 22.2727 15.8538 22.2727 11.6364C22.2727 7.41892 18.8538 4 14.6364 4C10.4189 4 7 7.41892 7 11.6364C7 15.8538 10.4189 19.2727 14.6364 19.2727Z" fill="#EB001B"></path><path d="M23.3637 19.2727C27.5811 19.2727 31 15.8538 31 11.6364C31 7.41892 27.5811 4 23.3637 4C19.1462 4 15.7273 7.41892 15.7273 11.6364C15.7273 15.8538 19.1462 19.2727 23.3637 19.2727Z" fill="#F79E1B"></path><path d="M22.2727 11.6362C22.2727 9.01797 20.9637 6.72706 19 5.41797C17.0364 6.83615 15.7273 9.12706 15.7273 11.6362C15.7273 14.1452 17.0364 16.5452 19 17.8543C20.9637 16.5452 22.2727 14.2543 22.2727 11.6362Z" fill="#FF5F00"></path></svg>
+          <svg class="pay-ic" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" fill="none" aria-labelledby="pi-amex"><title id="pi-amex">American Express</title><path d="M35 0H3C1.3 0 0 1.3 0 3V21C0 22.7 1.4 24 3 24H35C36.7 24 38 22.7 38 21V3C38 1.3 36.6 0 35 0Z" fill="#0071CE"></path><path d="M3 0.5H35C36.3348 0.5 37.5 1.58692 37.5 3V21C37.5 22.4239 36.4239 23.5 35 23.5H3C1.66524 23.5 0.5 22.4131 0.5 21V3C0.5 1.57614 1.57614 0.5 3 0.5Z" stroke="black" stroke-opacity="0.07"></path><path d="M25.8662 6.33203V3H31L31.8662 5.5332L32.7334 3H37V14.2002H36.7998L34.8672 16.2656L36.7998 18.3594H37V21.2666H33.5996L31.9336 19.3994L30.2002 21.2666H19.4668V12.666H16L20.2666 3H24.4004L25.8662 6.33203ZM20.5996 20.2656H27V18.5322H22.666V17.3994H26.8662V15.666H22.666V14.5322H27V12.7988H20.5996V20.2656ZM30.5332 16.5322L27 20.2656H29.5996L31.8662 17.8662L34.0664 20.2656H36.7324L33.1992 16.4658L36.7324 12.7988H34.1328L31.8662 15.1992L29.7324 12.7988H27L30.5332 16.5322ZM17.666 11.7324H19.9326L20.5332 10.1992H23.999L24.666 11.7324H26.999L23.666 4.19922H20.999L17.666 11.7324ZM33.5996 4.19922L31.9326 8.86621L30.1992 4.19922H27V11.666H29.0664V6.39941L31 11.666H32.7998L34.7324 6.39941V11.666H36.7324V4.13281L33.5996 4.19922ZM23.2656 8.46582H21.2656L22.2656 5.99902L23.2656 8.46582Z" fill="white"></path></svg>
+          <svg class="pay-ic" xmlns="http://www.w3.org/2000/svg" role="img" version="1.1" x="0" y="0" width="38" height="24" viewBox="0 0 165.521 105.965" aria-labelledby="pi-applepay"><title id="pi-applepay">Apple Pay</title><path fill="#000" d="M150.698 0H14.823c-.566 0-1.133 0-1.698.003-.477.004-.953.009-1.43.022-1.039.028-2.087.09-3.113.274a10.51 10.51 0 0 0-2.958.975 9.932 9.932 0 0 0-4.35 4.35 10.463 10.463 0 0 0-.975 2.96C.113 9.611.052 10.658.024 11.696a70.22 70.22 0 0 0-.022 1.43C0 13.69 0 14.256 0 14.823v76.318c0 .567 0 1.132.002 1.699.003.476.009.953.022 1.43.028 1.036.09 2.084.275 3.11a10.46 10.46 0 0 0 .974 2.96 9.897 9.897 0 0 0 1.83 2.52 9.874 9.874 0 0 0 2.52 1.83c.947.483 1.917.79 2.96.977 1.025.183 2.073.245 3.112.273.477.011.953.017 1.43.02.565.004 1.132.004 1.698.004h135.875c.565 0 1.132 0 1.697-.004.476-.002.952-.009 1.431-.02 1.037-.028 2.085-.09 3.113-.273a10.478 10.478 0 0 0 2.958-.977 9.955 9.955 0 0 0 4.35-4.35c.483-.947.789-1.917.974-2.96.186-1.026.246-2.074.274-3.11.013-.477.02-.954.022-1.43.004-.567.004-1.132.004-1.699V14.824c0-.567 0-1.133-.004-1.699a63.067 63.067 0 0 0-.022-1.429c-.028-1.038-.088-2.085-.274-3.112a10.4 10.4 0 0 0-.974-2.96 9.94 9.94 0 0 0-4.35-4.35A10.52 10.52 0 0 0 156.939.3c-1.028-.185-2.076-.246-3.113-.274a71.417 71.417 0 0 0-1.431-.022C151.83 0 151.263 0 150.698 0z"></path><path fill="#FFF" d="M150.698 3.532l1.672.003c.452.003.905.008 1.36.02.793.022 1.719.065 2.583.22.75.135 1.38.34 1.984.648a6.392 6.392 0 0 1 2.804 2.807c.306.6.51 1.226.645 1.983.154.854.197 1.783.218 2.58.013.45.019.9.02 1.36.005.557.005 1.113.005 1.671v76.318c0 .558 0 1.114-.004 1.682-.002.45-.008.9-.02 1.35-.022.796-.065 1.725-.221 2.589a6.855 6.855 0 0 1-.645 1.975 6.397 6.397 0 0 1-2.808 2.807c-.6.306-1.228.511-1.971.645-.881.157-1.847.2-2.574.22-.457.01-.912.017-1.379.019-.555.004-1.113.004-1.669.004H14.801c-.55 0-1.1 0-1.66-.004a74.993 74.993 0 0 1-1.35-.018c-.744-.02-1.71-.064-2.584-.22a6.938 6.938 0 0 1-1.986-.65 6.337 6.337 0 0 1-1.622-1.18 6.355 6.355 0 0 1-1.178-1.623 6.935 6.935 0 0 1-.646-1.985c-.156-.863-.2-1.788-.22-2.578a66.088 66.088 0 0 1-.02-1.355l-.003-1.327V14.474l.002-1.325a66.7 66.7 0 0 1 .02-1.357c.022-.792.065-1.717.222-2.587a6.924 6.924 0 0 1 .646-1.981c.304-.598.7-1.144 1.18-1.623a6.386 6.386 0 0 1 1.624-1.18 6.96 6.96 0 0 1 1.98-.646c.865-.155 1.792-.198 2.586-.22.452-.012.905-.017 1.354-.02l1.677-.003h135.875"></path><path fill="#000" d="M43.508 35.77c1.404-1.755 2.356-4.112 2.105-6.52-2.054.102-4.56 1.355-6.012 3.112-1.303 1.504-2.456 3.959-2.156 6.266 2.306.2 4.61-1.152 6.063-2.858"></path><path fill="#000" d="M45.587 39.079c-3.35-.2-6.196 1.9-7.795 1.9-1.6 0-4.049-1.8-6.698-1.751-3.447.05-6.645 2-8.395 5.1-3.598 6.2-.95 15.4 2.55 20.45 1.699 2.5 3.747 5.25 6.445 5.151 2.55-.1 3.549-1.65 6.647-1.65 3.097 0 3.997 1.65 6.696 1.6 2.798-.05 4.548-2.5 6.247-5 1.95-2.85 2.747-5.6 2.797-5.75-.05-.05-5.396-2.101-5.446-8.251-.05-5.15 4.198-7.6 4.398-7.751-2.399-3.548-6.147-3.948-7.447-4.048"></path><path fill="#000" d="M78.973 32.11c7.278 0 12.347 5.017 12.347 12.321 0 7.33-5.173 12.373-12.529 12.373h-8.058V69.62h-5.822V32.11h14.062zm-8.24 19.807h6.68c5.07 0 7.954-2.729 7.954-7.46 0-4.73-2.885-7.434-7.928-7.434h-6.706v14.894z"></path><path fill="#000" d="M92.764 61.847c0-4.809 3.665-7.564 10.423-7.98l7.252-.442v-2.08c0-3.04-2.001-4.704-5.562-4.704-2.938 0-5.07 1.507-5.51 3.82h-5.252c.157-4.86 4.731-8.395 10.918-8.395 6.654 0 10.995 3.483 10.995 8.89v18.663h-5.38v-4.497h-.13c-1.534 2.937-4.914 4.782-8.579 4.782-5.406 0-9.175-3.222-9.175-8.057zm17.675-2.417v-2.106l-6.472.416c-3.64.234-5.536 1.585-5.536 3.95 0 2.288 1.975 3.77 5.068 3.77 3.95 0 6.94-2.522 6.94-6.03z"></path><path fill="#000" d="M120.975 79.652v-4.496c.364.051 1.247.103 1.715.103 2.573 0 4.029-1.09 4.913-3.899l.52-1.663-9.852-27.293h6.082l6.863 22.146h.13l6.862-22.146h5.927l-10.216 28.67c-2.34 6.577-5.017 8.735-10.683 8.735-.442 0-1.872-.052-2.261-.157z"></path></svg>
+          <svg class="pay-ic" xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 38 24" width="38" height="24" aria-labelledby="pi-gpay"><title id="pi-gpay">Google Pay</title><path d="M35 0H3C1.3 0 0 1.3 0 3v18c0 1.7 1.4 3 3 3h32c1.7 0 3-1.3 3-3V3c0-1.7-1.4-3-3-3z" fill="#000" opacity=".07"></path><path d="M35 1c1.1 0 2 .9 2 2v18c0 1.1-.9 2-2 2H3c-1.1 0-2-.9-2-2V3c0-1.1.9-2 2-2h32" fill="#FFF"></path><path d="M18.093 11.976v3.2h-1.018v-7.9h2.691a2.447 2.447 0 0 1 1.747.692 2.28 2.28 0 0 1 .11 3.224l-.11.116c-.47.447-1.098.69-1.747.674l-1.673-.006zm0-3.732v2.788h1.698c.377.012.741-.135 1.005-.404a1.391 1.391 0 0 0-1.005-2.354l-1.698-.03zm6.484 1.348c.65-.03 1.286.188 1.778.613.445.43.682 1.03.65 1.649v3.334h-.969v-.766h-.049a1.93 1.93 0 0 1-1.673.931 2.17 2.17 0 0 1-1.496-.533 1.667 1.667 0 0 1-.613-1.324 1.606 1.606 0 0 1 .613-1.336 2.746 2.746 0 0 1 1.698-.515c.517-.02 1.03.093 1.49.331v-.208a1.134 1.134 0 0 0-.417-.901 1.416 1.416 0 0 0-.98-.368 1.545 1.545 0 0 0-1.319.717l-.895-.564a2.488 2.488 0 0 1 2.182-1.06zM23.29 13.52a.79.79 0 0 0 .337.662c.223.176.5.269.785.263.429-.001.84-.17 1.146-.472.305-.286.478-.685.478-1.103a2.047 2.047 0 0 0-1.324-.374 1.716 1.716 0 0 0-1.03.294.883.883 0 0 0-.392.73zm9.286-3.75l-3.39 7.79h-1.048l1.281-2.728-2.224-5.062h1.103l1.612 3.885 1.569-3.885h1.097z" fill="#5F6368"></path><path d="M13.986 11.284c0-.308-.024-.616-.073-.92h-4.29v1.747h2.451a2.096 2.096 0 0 1-.9 1.373v1.134h1.464a4.433 4.433 0 0 0 1.348-3.334z" fill="#4285F4"></path><path d="M9.629 15.721a4.352 4.352 0 0 0 3.01-1.097l-1.466-1.14a2.752 2.752 0 0 1-4.094-1.44H5.577v1.17a4.53 4.53 0 0 0 4.052 2.507z" fill="#34A853"></path><path d="M7.079 12.05a2.709 2.709 0 0 1 0-1.735v-1.17H5.577a4.505 4.505 0 0 0 0 4.075l1.502-1.17z" fill="#FBBC04"></path><path d="M9.629 8.44a2.452 2.452 0 0 1 1.74.68l1.3-1.293a4.37 4.37 0 0 0-3.065-1.183 4.53 4.53 0 0 0-4.027 2.5l1.502 1.171a2.715 2.715 0 0 1 2.55-1.875z" fill="#EA4335"></path></svg>
+        </div>
+      </div>
+      <div class="fb-links">
+        <span>© 2026, Bambora</span>
+        <span class="sep">·</span><a href="#">Privacy policy</a>
+        <span class="sep">·</span><a href="#">Refund policy</a>
+        <span class="sep">·</span><a href="#">Terms of service</a>
+        <span class="sep">·</span><a href="#">Contact information</a>
+        <span class="sep">·</span><a href="#">Shipping policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+const CFG = JSON.parse(document.getElementById('lp-config').textContent);
+const state = { bundle:'b1', color1:0, color2:1 };
+const money = v => CFG.currency + v.toFixed(2).replace('.',',');
+
+/* ---- preços dos bundles a partir do config (fonte única) ---- */
+Object.entries(CFG.bundles).forEach(([id,bd])=>{
+  const card=document.querySelector('.bundle[data-bundle="'+id+'"]');
+  if(!card) return;
+  card.querySelector('.now').textContent=money(bd.price);
+  card.querySelector('.was').textContent=money(bd.compareAt);
+  card.querySelector('.badge-off').textContent=bd.badge;
+});
+document.getElementById('atc').textContent='ADD TO CART • '+money(CFG.bundles.b1.price);
+
+/* ---- render swatches ---- */
+const swWrap = document.getElementById('swatches');
+CFG.colors.forEach((c,i)=>{
+  const b=document.createElement('button');
+  b.className='swatch'+(i===0?' active':'');
+  b.title=c.name;
+  b.innerHTML=`<img src="${c.sw}" alt="${c.name}">`;
+  b.onclick=()=>pickColor(i);
+  swWrap.appendChild(b);
+});
+
+/* ---- render thumbnails ---- */
+const thWrap=document.getElementById('thumbs');
+CFG.gallery.forEach((src,i)=>{
+  const t=document.createElement('div');
+  t.className='thumb'+(i===0?' active':'');
+  t.innerHTML=`<img src="${src}" alt="">`;
+  t.onclick=()=>{document.getElementById('mainImg').src=src;[...thWrap.children].forEach(x=>x.classList.remove('active'));t.classList.add('active');};
+  thWrap.appendChild(t);
+});
+
+/* ---- populate Buy2 selects ---- */
+['sel1','sel2'].forEach((id,idx)=>{
+  const s=document.getElementById(id);
+  CFG.colors.forEach((c,i)=>{const o=document.createElement('option');o.value=i;o.textContent=c.name;s.appendChild(o);});
+  s.value = idx===0?0:1;
+});
+updateSelPreview();
+
+/* ---- color pick (main swatch row) ---- */
+function pickColor(i){
+  state.color1=i;
+  document.getElementById('mainImg').src=CFG.colors[i].img;
+  document.getElementById('colorName').textContent=CFG.colors[i].name;
+  [...swWrap.children].forEach((x,idx)=>x.classList.toggle('active',idx===i));
+  // sincroniza thumb principal
+  [...thWrap.children].forEach(x=>x.classList.remove('active'));
+  document.getElementById('sel1').value=i; updateSelPreview();
+}
+
+/* ---- bundle select ---- */
+function selectBundle(id){
+  state.bundle=id;
+  document.querySelectorAll('.bundle').forEach(b=>b.classList.toggle('active',b.dataset.bundle===id));
+  document.getElementById('b2colors').classList.toggle('show',id==='b2');
+  const bd=CFG.bundles[id];
+  document.getElementById('atc').textContent='ADD TO CART • '+money(bd.price);
+}
+
+/* ---- Buy2 dropdown colors ---- */
+function onSelColor(slot,val){
+  const i=parseInt(val,10);
+  if(slot===1) state.color1=i; else state.color2=i;
+  updateSelPreview();
+}
+function updateSelPreview(){
+  document.getElementById('sw1').src=CFG.colors[document.getElementById('sel1').value].sw;
+  document.getElementById('sw2').src=CFG.colors[document.getElementById('sel2').value].sw;
+}
+
+/* ---- add to cart → redireciona pro smartlink personalizado ---- */
+function addToCart(){
+  window.location.href = CFG.checkoutUrl;
+}
+
+/* ---- reviews (Loox) ---- */
+const RVS = JSON.parse(document.getElementById('reviews-data').textContent);
+const rvGrid = document.getElementById('rvGrid');
+let rvShown = 0; const RV_STEP = 8;
+function renderReviews(){
+  RVS.slice(rvShown, rvShown+RV_STEP).forEach(r=>{
+    const c=document.createElement('div'); c.className='rv-card';
+    const age = r.age ? ' <span class="rv-age">('+r.age+')</span>' : '';
+    c.innerHTML='<div class="ph"><img loading="lazy" src="'+r.file+'" alt="Review by '+r.author+'"></div>'+
+      '<div class="rvbody"><div class="st">★★★★★</div>'+
+      '<div class="au">'+r.author+' <span class="vf">✔ Verified</span></div>'+
+      '<div class="tx">'+r.body+age+'</div></div>';
+    rvGrid.appendChild(c);
+  });
+  rvShown = Math.min(rvShown+RV_STEP, RVS.length);
+  if(rvShown>=RVS.length) document.getElementById('rvMore').style.display='none';
+}
+renderReviews();
+document.getElementById('rvMore').addEventListener('click', renderReviews);
+
+/* ---- drawer do menu ---- */
+function toggleDrawer(open){
+  document.getElementById('drawer').classList.toggle('open',open);
+  document.getElementById('drawerOverlay').classList.toggle('open',open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+
+/* ---- countdown timer ---- */
+let t=9*60+59;
+const tEl=document.getElementById('timer');
+setInterval(()=>{t=t>0?t-1:9*60+59;const m=String(Math.floor(t/60)).padStart(2,'0'),s=String(t%60).padStart(2,'0');tEl.textContent=`${m}:${s}`;},1000);
+</script>
+</body>
+</html>
